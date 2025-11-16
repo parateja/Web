@@ -20,7 +20,7 @@ document.getElementById('google').addEventListener('click', function(){
 
 
 document.querySelector('.SignUp').addEventListener('click',()=>{
-    window.location.href="Signup.html"
+    window.location.href="SignUp.html"
 })
 
 document.querySelector('.SignIn').addEventListener('click',()=>{
