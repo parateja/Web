@@ -1,0 +1,68 @@
+ *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        h1{
+            color: black;
+            text-align: center;
+        }
+        body{
+            background-color: rgba(40, 40, 235, 0.877);
+        }
+        .Container{
+            background-color: white;
+            width:400px;
+            height: 70vh;
+            border: 1px solid wheat;
+            margin-left: 600px;
+            margin-top: 50px;
+        }
+        h1{
+            margin-top: 20px;
+        }
+
+        input[type='email'],input[type='password']{
+            margin-top: 30px;
+            margin-left: 35px;
+            width: 330px;
+            height: 30px;
+            border-radius: 5px;
+        }
+
+        .Container h5{
+            margin-top: 15px;
+            text-align: center;
+        }
+        .Container p{
+            border: 1px solid black;
+            margin-left: 35px;
+            margin-right: 30px;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+           input[type='button']{
+            margin-top: 30px;
+            margin-left: 35px;
+            width: 330px;
+            height: 30px;
+            position: relative;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .fa-facebook{
+            margin-left: 0px;
+            position: absolute;
+            top:20px;
+            bottom: 100px;
+        }
+
+        #Signup{
+            background-color: rgba(50, 50, 234, 0.603);
+        }
+
+        #Facebook{
+            background-color: rgba(17, 17, 180, 0.763);
+        }

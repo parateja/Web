@@ -1,0 +1,181 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+
+
+.Container{
+    background-image: url(office2.webp); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #808080a2;
+    width:98%;
+    height:96vh;
+    margin-left: 10px;
+    
+   
+}
+
+.green{
+    width: 100%;
+    height:60px;
+    background-color: lightgreen;
+}
+
+.green ul li {
+    text-decoration: none;
+    display: inline-block;
+    margin-left: 20px;
+    color: white;
+}
+
+.green ul li:hover{
+    cursor: pointer;
+    font-size: 25px;
+}
+
+#facebook:hover{
+    
+    color: blue;
+}
+
+#twitter:hover{
+    color: grey;
+}
+
+#instagram:hover{
+    color: lightcoral;
+}
+
+#linkedin:hover{
+    color: lightskyblue;
+}
+
+#google:hover{
+    color: yellow;
+}
+
+
+
+.SignUp{
+    margin-left: 800px;
+    min-width: 1px;
+    min-height: 1px;
+    background-color: white;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.SignIn{
+    margin-left: 30px;
+    min-width: 1px;
+    min-height: 1px;
+    background-color: white;
+    padding: 10px;
+    color: green;
+    font-weight: bold;
+}
+
+.SignUp:hover,.SignIn:hover{
+    background-color: aquamarine;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+ .white{
+    background-color: wheat;
+    margin-top: 0;
+    padding-top: 1px;
+    height: 100px;
+}
+
+.fa-graduation-cap{
+    margin-left: 70px;
+    font-size: 30px;
+}
+
+#Home{
+    margin-left: 200px;
+}
+
+#EduGrids{
+    margin-left: 2px;
+    font-size: 30px;
+}
+
+span{
+    color: green;
+}
+
+.white ul li{
+    display: inline-block;
+    margin-left: 70px;
+    font-weight: bold;
+} 
+.white ul li:hover{
+    cursor: pointer;
+    color: rgb(47, 235, 47);
+}
+
+input[type="text"]{
+    width: 200px;
+    height: 40px;
+    text-align: center;
+    position: relative;
+    border-radius: 10px;
+    border: 1px solid grey;
+}
+
+.fa-magnifying-glass{
+    position: absolute;
+    left:0;
+    top:113px;
+    margin-left: 1400px;
+}
+
+.content{
+    text-align: center;
+    margin-top: 150px;
+}
+
+input[type='button']{
+    width: 200px;
+    height: 40px;
+    border-radius: 20px;
+    border: 1px solid white;
+    background-color: rgb(2, 97, 50);
+    margin-bottom: 10px;
+}
+
+.content h1{
+    color: white;
+    margin-bottom: 20px;
+}
+.content h6{
+    color: white;
+    font-size: 20px;
+}
+
+.footer{
+    margin-left: 620px;
+}
+
+input[type='button1']{
+    width: 120px;
+    height: 40px;
+    background-color: white;
+    color: black;
+    text-align: center;
+}
+
+input[type='button2']{
+    width: 120px;
+    height: 40px;
+    background-color: rgb(2, 97, 50);
+    color: white;
+    text-align: center;
+}  
